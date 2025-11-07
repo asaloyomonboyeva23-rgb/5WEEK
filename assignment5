@@ -25,7 +25,6 @@ def process_ledger(initial_accounts, initial_balances, transactions):
             index = find_account_index(accounts, account_id)
             if index != -1 and balances[index] >= amount:
                 balances[index]-= amount_w 
-    #return accounts_2 ,balances_2
     return accounts , balances
     
 accounts = ["ACC-001","ACC-002","ACC-003 "]
@@ -40,6 +39,5 @@ daily_transactions = [
 final_accounts , final_balances =  process_ledger(accounts, balances, daily_transactions)
 print("Final Accounts:",final_accounts)
 print("Final Balances:",final_balances)
-
 
      
